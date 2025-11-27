@@ -124,6 +124,13 @@ Future work in CPU-related design: datapath, control unit, instruction cycle, et
 
 The objective is to build a clean, reusable, and pedagogical library of Verilog codes, testbenches, and notes for revision, teaching, and advanced hardware projects.
 
+
+## Aborescence
+
+Exécute :
+
+./setup_digital_design.sh
+
 ## License
 
 This repository is released under the MIT License.
