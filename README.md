@@ -45,7 +45,7 @@ By working through this repository, I want to:
 
 ## Repository Structure
 
-> ⚠️ This is the *intended* structure; some parts may be “in progress”.
+>  This is the *intended* structure; some parts may be “in progress”.
 
 ```text
 verilog_hdl_design/
@@ -83,3 +83,49 @@ verilog_hdl_design/
 └── docs/
     ├── notes/
     └── diagrams/
+
+
+
+
+## Tools
+
+| Category            | Tool / Stack                                   |
+|--------------------|------------------------------------------------|
+| HDL simulation     | Icarus Verilog (`iverilog`) + GTKWave          |
+| Alternative sim     | ModelSim / Questa (if available)               |
+| Text editor / IDE   | VS Code + Verilog extensions                  |
+| Documentation       | Markdown + (optionally) LaTeX                 |
+| Version control     | Git + GitHub                                   |
+
+---
+
+## Getting Started
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/marex-design/digital_design.git
+cd digital_design
+
+
+
+
+
+Academic & Personal Context
+
+This repository is part of my Digital Design learning journey as an Electronic & Computer Engineering student at UNIKIN.
+
+It connects directly to:
+
+Course projects and laboratory work
+
+Preparation for FPGA platforms (Basys 3, Nexys A7, DE1-SoC, etc.)
+
+Future CPU-related designs: datapath, control unit, and instruction cycle
+
+The goal is to maintain a clean, reusable, and pedagogical library of Verilog codes, testbenches, and notes that will serve for revision, teaching, and advanced digital projects.
+
+License
+
+This repository is released under the MIT License.
+You are free to use, adapt, and extend these examples — especially for learning and teaching.
