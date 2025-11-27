@@ -1,6 +1,6 @@
 # Verilog HDL Design — Code & Learning Journey
 
-![GitHub last commit](https://img.shields.io/github/last-commit/marex-design/verilog_hdl_design)
+![GitHub last commit](https://img.shields.io/github/last-last-commit/marex-design/digital_design)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 ![Status](https://img.shields.io/badge/status-active-success)
 ![Made with](https://img.shields.io/badge/made%20with-Verilog%20%7C%20Icarus%20%7C%20GTKWave-orange)
@@ -8,7 +8,7 @@
 > A structured, chapter-by-chapter journey through **Verilog HDL** and **Digital Logic Design**,  
 > inspired by the book *Verilog HDL* / *Verilog HDL Design Examples* and academic courses in Digital Design.  
 > **Exaucé Maruba Kambale**,  
-> **exauce.kambale@unikin.ac.cd**,  
+> **exauce.kambale@unikin.ac.cd**  
 > *Université de Kinshasa — Faculté Polytechnique — Département de Génie Électrique et Informatique — Option : Électronique.*
 
 ---
@@ -24,31 +24,31 @@ This repository contains my **personal Verilog HDL codes**, testbenches, and not
 
 Each folder is organized to follow **chapters and sections** of the reference book, with a focus on:
 
-- **For dummies style** implementations  
-- Clean, commented Verilog code (design + testbench)  
-- Small, incremental examples instead of big jumps  
-- Reproducible simulations with open-source tools
+- **For dummies style** explanations  
+- Clean Verilog code (design + testbench)  
+- Small, incremental examples  
+- Reproducible simulations using open-source tools
 
 ---
 
 ## Learning Goals
 
-By working through this repository, I want to:
+By working through this repository, I aim to:
 
 - Strengthen my understanding of **digital logic** through Verilog  
-- Practice **different modeling styles**: gate-level, dataflow, behavioral, structural  
+- Practice different modeling styles: **gate-level**, **dataflow**, **behavioral**, **structural**  
 - Learn how to write **clean testbenches** and verify designs  
-- Build a reusable base of **Verilog examples** for teaching, labs, and future projects  
-- Prepare for more advanced topics: **FPGA implementation** and **CPU datapath/control design**
+- Build a reusable library of Verilog examples for teaching and advanced projects  
+- Prepare for more advanced subjects like **FPGA implementation** and **CPU datapath/control design**
 
 ---
 
 ## Repository Structure
 
->  This is the *intended* structure; some parts may be “in progress”.
+> This is the *intended* structure; some parts may still be “in progress”.
 
 ```text
-verilog_hdl_design/
+digital_design/
 ├── ch01_logic_elements/
 │   ├── gates_primitives/
 │   ├── simple_expressions/
@@ -86,6 +86,7 @@ verilog_hdl_design/
 
 
 
+```
 
 ## Tools
 
@@ -107,25 +108,25 @@ verilog_hdl_design/
 git clone https://github.com/marex-design/digital_design.git
 cd digital_design
 
+```
 
+## Academic & Personal Context
 
+This repository is part of my Digital Design learning journey as a student in Electronic & Computer Engineering at UNIKIN.
 
+It is directly connected to:
 
-Academic & Personal Context
-
-This repository is part of my Digital Design learning journey as an Electronic & Computer Engineering student at UNIKIN.
-
-It connects directly to:
-
-Course projects and laboratory work
+Course projects and laboratory sessions
 
 Preparation for FPGA platforms (Basys 3, Nexys A7, DE1-SoC, etc.)
 
-Future CPU-related designs: datapath, control unit, and instruction cycle
+Future work in CPU-related design: datapath, control unit, instruction cycle, etc.
 
-The goal is to maintain a clean, reusable, and pedagogical library of Verilog codes, testbenches, and notes that will serve for revision, teaching, and advanced digital projects.
+The objective is to build a clean, reusable, and pedagogical library of Verilog codes, testbenches, and notes for revision, teaching, and advanced hardware projects.
 
-License
+## License
 
 This repository is released under the MIT License.
 You are free to use, adapt, and extend these examples — especially for learning and teaching.
+
+
