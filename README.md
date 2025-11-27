@@ -1,61 +1,85 @@
-# Digital Design — Complete Learning Journey
+# Verilog HDL Design — Code & Learning Journey
 
-![GitHub last commit](https://img.shields.io/github/last-commit/marex-design/digital_design)
+![GitHub last commit](https://img.shields.io/github/last-commit/marex-design/verilog_hdl_design)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 ![Status](https://img.shields.io/badge/status-active-success)
-![Made with](https://img.shields.io/badge/made%20with-Logisim%20%7C%20Verilog%20%7C%20FPGA-orange)
+![Made with](https://img.shields.io/badge/made%20with-Verilog%20%7C%20Icarus%20%7C%20GTKWave-orange)
 
-> A 20-week, hands-on roadmap to master **Digital Design**, from logic gates to FPGA and CPU architecture.  
->  **Exaucé Maruba Kambale**,  
-> **exauce.kambale@unikin.ac.cd**,
+> A structured, chapter-by-chapter journey through **Verilog HDL** and **Digital Logic Design**,  
+> inspired by the book *Verilog HDL* / *Verilog HDL Design Examples* and academic courses in Digital Design.  
+> **Exaucé Maruba Kambale**,  
+> **exauce.kambale@unikin.ac.cd**,  
 > *Université de Kinshasa — Faculté Polytechnique — Département de Génie Électrique et Informatique — Option : Électronique.*
 
 ---
 
 ## Overview
 
-This repository documents a complete academic journey in **Digital Design**, blending theoretical knowledge, circuit simulation, HDL coding, and practical FPGA implementation.
+This repository contains my **personal Verilog HDL codes**, testbenches, and notes, built step by step while studying:
 
-### Learning Outcomes
-- Understand binary systems and Boolean logic  
-- Build combinational and sequential circuits  
-- Write and simulate HDL (Verilog/VHDL)  
-- Implement designs on FPGA boards (Basys 3 / Nexys A7)  
-- Design a simple LEGv8 / MIPS-style processor  
+- Logic elements and basic gates  
+- Combinational logic design (adders, multiplexers, decoders, comparators, etc.)  
+- Sequential logic design (flip-flops, counters, registers, FSMs)  
+- Computer arithmetic (adders, subtractors, multipliers, arithmetic units)  
 
----
+Each folder is organized to follow **chapters and sections** of the reference book, with a focus on:
 
-## Weekly Plan (Semester Structure)
-
-| Module | Weeks | Topics | Projects |
-|:--|:--|:--|:--|
-| **1. Logic Foundations** | 1–3 | Boolean algebra, truth tables, combinational circuits | Majority detector, Binary calculator |
-| **2. Sequential Circuits** | 4–6 | Flip-flops, counters, FSMs | Traffic light, Vending machine |
-| **3. HDL – Verilog/VHDL** | 7–10 | Behavioral modeling, testbenches | Adders, FSM simulation |
-| **4. FPGA Design** | 11–15 | Vivado flow, synthesis, constraints | UART, PWM, LED display |
-| **5. CPU Architecture** | 16–20 | Datapath, control unit, instruction cycle | Simple LEGv8 CPU |
+- **For dummies style** implementations  
+- Clean, commented Verilog code (design + testbench)  
+- Small, incremental examples instead of big jumps  
+- Reproducible simulations with open-source tools
 
 ---
 
-## Tools
+## Learning Goals
 
-| Category | Tool |
-|:--|:--|
-| Logic simulation | [Logisim Evolution](https://github.com/logisim-evolution/logisim-evolution) |
-| HDL simulation | Icarus Verilog + GTKWave |
-| FPGA synthesis | Xilinx Vivado / Intel Quartus Prime |
-| Documentation | Markdown + LaTeX |
-| Version control | Git + GitHub |
+By working through this repository, I want to:
+
+- Strengthen my understanding of **digital logic** through Verilog  
+- Practice **different modeling styles**: gate-level, dataflow, behavioral, structural  
+- Learn how to write **clean testbenches** and verify designs  
+- Build a reusable base of **Verilog examples** for teaching, labs, and future projects  
+- Prepare for more advanced topics: **FPGA implementation** and **CPU datapath/control design**
 
 ---
 
-## How to Use
+## Repository Structure
 
-```bash
-# Clone the repository
-git clone https://github.com/marex-design/digital_design.git
-cd digital_design
+> ⚠️ This is the *intended* structure; some parts may be “in progress”.
 
-# Open week 1 project
-cd week01_logic_basics
-java -jar "path/to/logisim-evolution.jar" projects/majority_detector.circ
+```text
+verilog_hdl_design/
+├── ch01_logic_elements/
+│   ├── gates_primitives/
+│   ├── simple_expressions/
+│   ├── modules_and_ports/
+│   ├── dataflow_examples/
+│   ├── behavioral_examples/
+│   ├── structural_examples/
+│   └── tasks_functions/
+│
+├── ch02_combinational_logic/
+│   ├── boolean_equations/
+│   ├── adders_subtractors/
+│   ├── multiplexers/
+│   ├── decoders_encoders/
+│   ├── comparators/
+│   ├── code_converters/
+│   └── rom_pal_pla/
+│
+├── ch03_sequential_logic/
+│   ├── latches_flipflops/
+│   ├── registers/
+│   ├── counters/
+│   ├── shift_registers/
+│   └── fsms/
+│
+├── ch04_computer_arithmetic/
+│   ├── ripple_carry_adders/
+│   ├── carry_lookahead/
+│   ├── multipliers/
+│   └── arithmetic_units/
+│
+└── docs/
+    ├── notes/
+    └── diagrams/
