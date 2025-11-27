@@ -87,7 +87,7 @@ digital_design/
 
 
 ```
-Dans chaque testbench, ajoute les lignes suivantes :
+## Dans chaque testbench, ajoute les lignes suivantes :
 
 initial begin
     $dumpfile("wave/dump.vcd");
@@ -96,12 +96,12 @@ end
 
 
 
-Exemple pour tester un fichier dans :
+## Exemple pour tester un fichier dans :
 
 ch01_logic_elements/gates_primitives/
 
 
-Commande :
+## Commande :
 
 make run DIR=ch01_logic_elements/gates_primitives FILE=and_gate_tb.v
 
