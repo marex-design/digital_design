@@ -87,6 +87,24 @@ digital_design/
 
 
 ```
+Dans chaque testbench, ajoute les lignes suivantes :
+
+initial begin
+    $dumpfile("wave/dump.vcd");
+    $dumpvars(0, uut);  // ou le nom de ton instance
+end
+
+
+
+Exemple pour tester un fichier dans :
+
+ch01_logic_elements/gates_primitives/
+
+
+Commande :
+
+make run DIR=ch01_logic_elements/gates_primitives FILE=and_gate_tb.v
+
 
 ## Tools
 
